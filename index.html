@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aydu — AI YouTube Shorts & Reels Idea Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎬 Aydu ReelSpark</h1>
+      <p>Generate viral YouTube Shorts & Instagram Reels hooks, scripts, and hashtags in seconds.</p>
+    </header>
+
+    <main class="card">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="niche">Content Niche</label>
+          <select id="niche">
+            <option value="tech">AI & Tech Tools</option>
+            <option value="finance">Personal Finance & Investing</option>
+            <option value="fitness">Fitness & Health</option>
+            <option value="motivation">Productivity & Mindset</option>
+            <option value="storytelling">Facts & Storytelling</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="tone">Video Style / Hook Type</label>
+          <select id="tone">
+            <option value="curiosity">Curiosity Gap ("Nobody talks about...")</option>
+            <option value="mistake">Stop Doing This ("3 mistakes ruining...")</option>
+            <option value="listicle">Fast Listicle ("Top 3 tools for...")</option>
+            <option value="story">Mini Case Study ("How X changed Y...")</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="keyword">Specific Topic or Keyword (Optional)</label>
+        <input type="text" id="keyword" placeholder="e.g., ChatGPT, morning routine, saving money..." />
+      </div>
+
+      <button id="generateBtn" class="btn-primary">✨ Generate Reel Idea</button>
+    </main>
+
+    <section id="resultSection" class="card hidden">
+      <div class="result-header">
+        <span class="badge" id="resultBadge">AI & Tech</span>
+        <button id="copyBtn" class="btn-secondary">📋 Copy Script</button>
+      </div>
+
+      <div class="script-block">
+        <h3>🪝 3-Second Hook</h3>
+        <p id="hookOutput"></p>
+      </div>
+
+      <div class="script-block">
+        <h3>🎥 Body & Visual Direction (15–40s)</h3>
+        <p id="bodyOutput"></p>
+      </div>
+
+      <div class="script-block">
+        <h3>📣 Call to Action (CTA)</h3>
+        <p id="ctaOutput"></p>
+      </div>
+
+      <div class="script-block">
+        <h3>🏷️ Caption & Hashtags</h3>
+        <p id="captionOutput" class="hashtags"></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="history-header">
+        <h2>Saved Ideas</h2>
+        <button id="clearHistoryBtn" class="btn-text">Clear</button>
+      </div>
+      <ul id="historyList" class="history-list">
+        <li class="empty-msg">No saved ideas yet. Click generate above!</li>
+      </ul>
+    </section>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
